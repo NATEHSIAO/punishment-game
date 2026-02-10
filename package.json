@@ -12,7 +12,7 @@
     "@swc/helpers": "^0.5.15",
     "caniuse-lite": "^1.0.30001690",
     "framer-motion": "^11.0.3",
-    "next": "^13.4.19",
+    "next": "^16.1.5",
     "picocolors": "^1.1.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
